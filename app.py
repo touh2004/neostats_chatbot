@@ -3,7 +3,6 @@ from groq import Groq
 import os
 
 client = Groq(api_key=st.secrets["GROQ_API_KEY"])
-from groq import Groq
 
 
 
